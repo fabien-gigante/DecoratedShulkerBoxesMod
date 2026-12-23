@@ -11,7 +11,7 @@ import com.fabien_gigante.DecoratedBoxComponent;
 import com.fabien_gigante.Decorable;
 import com.fabien_gigante.Dyeable;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.HolderLookup.Provider;
+import net.minecraft.core.HolderGetter.Provider;
 import net.minecraft.core.component.DataComponentGetter;
 import net.minecraft.core.component.DataComponentMap;
 import net.minecraft.nbt.CompoundTag;
